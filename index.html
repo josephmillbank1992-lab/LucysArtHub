@@ -12,6 +12,17 @@
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css" />
   <link rel="stylesheet" href="/enhancements.css" />
+  <link rel="stylesheet" href="/elf-takeover-2026.css" />
+  <script>
+    (() => {
+      const now = Date.now();
+      const starts = Date.UTC(2026, 11, 1);
+      const ends = Date.UTC(2027, 0, 1);
+      if (now < starts || now >= ends) return;
+
+      document.documentElement.classList.add('elf-available');
+    })();
+  </script>
 </head>
 <body>
   <div class="sparkle-layer" aria-hidden="true"></div>
@@ -32,6 +43,10 @@
   </header>
 
   <main id="top">
+    <aside class="elf-trigger section-shell" hidden aria-labelledby="elf-alert">
+      <p id="elf-alert"><strong>Lucy! The elves got onto Dad’s PC.</strong> Something’s happened to your website…</p>
+      <button class="pill-button primary" id="start-elf-takeover" type="button">See what the elves did</button>
+    </aside>
     <section class="hero section-shell">
       <div class="hero-copy">
         <span class="eyebrow">Welcome to the castle ✨</span>
@@ -56,6 +71,20 @@
           <span class="castle castle-left"></span>
           <span class="castle castle-right"></span>
         </div>
+        <figure class="elf-photo" data-elf-only hidden>
+          <img data-src="/assets/elf-takeover-workshop.png" alt="Two red-hatted elves caught making a mess at Lucy’s art table" fetchpriority="high" width="1536" height="1024" />
+          <figcaption>Caught red-handed in the art room</figcaption>
+          <button class="elf-spot" type="button" data-elf-only hidden data-elf-name="Jingle" aria-label="Find Jingle the elf" aria-pressed="false"><svg viewBox="0 0 48 56" aria-hidden="true" focusable="false">
+  <path d="M10 34c-6 0-7 5-1 7l4 1M38 34c6 0 7 5 1 7l-4 1" fill="#e9a780"/>
+  <path d="m11 50 7-11h12l7 11-6 4H17z" fill="#b6243c"/>
+  <path d="m14 44 10 8 10-8-5-2H18z" fill="#fff5df"/>
+  <ellipse cx="24" cy="33" rx="13" ry="13" fill="#ffc69a"/>
+  <path d="M11 29Q14 14 34 8Q27 17 38 29Z" fill="#b6243c"/>
+  <circle cx="34" cy="8" r="4" fill="#fff5df"/>
+  <path d="M11 28q13-5 27 0l-1 5q-14-4-26 0z" fill="#fff5df"/>
+  <path d="M17 35h1m12 0h1m-11 5q4 4 8 0" stroke="#49291f" stroke-width="2" stroke-linecap="round" fill="none"/>
+</svg></button>
+        </figure>
         <article class="featured-frame">
           <span class="ribbon">2nd place winner 🏆</span>
           <img src="/assets/eeveely.webp" alt="Lucy's Eeveely artwork, drawn inside a Pokémon-style card template" />
@@ -84,7 +113,22 @@
       </div>
     </section>
 
+    <section class="elf-hunt" data-elf-only hidden aria-label="Elf hide and seek">
+      <p><strong>Elf hide and seek</strong> · <span id="elf-hunt-progress" role="status">0 of 3 elves found</span></p>
+      <p id="elf-hunt-clue" aria-live="polite">Clue: one elf got a little too close to the camera.</p>
+    </section>
+
     <section class="gallery-section section-shell" id="gallery">
+      <button class="elf-spot" type="button" data-elf-only hidden data-elf-name="Crumbs" aria-label="Find Crumbs the elf" aria-pressed="false"><svg viewBox="0 0 48 56" aria-hidden="true" focusable="false">
+  <path d="M10 34c-6 0-7 5-1 7l4 1M38 34c6 0 7 5 1 7l-4 1" fill="#e9a780"/>
+  <path d="m11 50 7-11h12l7 11-6 4H17z" fill="#227150"/>
+  <path d="m14 44 10 8 10-8-5-2H18z" fill="#fff5df"/>
+  <ellipse cx="24" cy="33" rx="13" ry="13" fill="#ffc69a"/>
+  <path d="M11 29Q14 14 34 8Q27 17 38 29Z" fill="#227150"/>
+  <circle cx="34" cy="8" r="4" fill="#fff5df"/>
+  <path d="M11 28q13-5 27 0l-1 5q-14-4-26 0z" fill="#fff5df"/>
+  <path d="M17 35h1m12 0h1m-11 5q4 4 8 0" stroke="#49291f" stroke-width="2" stroke-linecap="round" fill="none"/>
+</svg></button>
       <div class="section-heading">
         <div>
           <span class="eyebrow">The castle gallery</span>
@@ -181,6 +225,16 @@
           <h2>Make the picture swap!</h2>
           <p>Lucy wanted pictures that can change into other pictures. Press the button and the castle frame will magically swap artwork.</p>
           <button class="pill-button primary" id="swapArt" type="button">Swap the picture ✨</button>
+          <button class="elf-spot" type="button" data-elf-only hidden data-elf-name="Pickle" aria-label="Find Pickle the elf" aria-pressed="false"><svg viewBox="0 0 48 56" aria-hidden="true" focusable="false">
+  <path d="M10 34c-6 0-7 5-1 7l4 1M38 34c6 0 7 5 1 7l-4 1" fill="#e9a780"/>
+  <path d="m11 50 7-11h12l7 11-6 4H17z" fill="#b6243c"/>
+  <path d="m14 44 10 8 10-8-5-2H18z" fill="#fff5df"/>
+  <ellipse cx="24" cy="33" rx="13" ry="13" fill="#ffc69a"/>
+  <path d="M11 29Q14 14 34 8Q27 17 38 29Z" fill="#b6243c"/>
+  <circle cx="34" cy="8" r="4" fill="#fff5df"/>
+  <path d="M11 28q13-5 27 0l-1 5q-14-4-26 0z" fill="#fff5df"/>
+  <path d="M17 35h1m12 0h1m-11 5q4 4 8 0" stroke="#49291f" stroke-width="2" stroke-linecap="round" fill="none"/>
+</svg></button>
         </div>
         <div class="swap-frame" aria-live="polite">
           <img id="swapImage" src="/assets/red-kite-emily.webp" alt="Red Kite Emily artwork" />
@@ -281,6 +335,105 @@
     </div>
   </dialog>
 
+
+  <script>
+    (() => {
+      const page = document.documentElement;
+      if (!page.classList.contains('elf-available')) return;
+
+      const trigger = document.querySelector('.elf-trigger');
+      const launch = document.querySelector('#start-elf-takeover');
+      trigger.hidden = false;
+      launch.addEventListener('click', activateTakeover, { once: true });
+
+      function activateTakeover() {
+        page.classList.add('elf-season');
+        trigger.hidden = true;
+        document.title = "The Elf Takeover | Lucy's Belle Art Castle";
+        document.querySelector('meta[name="theme-color"]').content = '#153e30';
+
+        const copy = {
+          '.brand-mark': '✶',
+          '.brand small': 'Elf Workshop',
+          '.nav-links a[href="#gallery"]': 'Art stash',
+          '.nav-links a[href="#magic"]': 'Elf magic',
+          '.hero .eyebrow': 'An urgent message from the elves',
+          '.hero h1 > span': 'taken over!',
+          '.hero-intro': 'Lucy, we snuck out after bedtime and turned your Art Castle into our Christmas workshop. We borrowed the crayons, hung the pictures wonky and left three elves hiding around the site.',
+          '.hero-actions .primary': 'See what they did to the art',
+          '#randomHero': 'Shuffle the art',
+          '#gallery .eyebrow': 'The elves’ art stash',
+          '#gallery h2': 'Who hung these up?',
+          '#gallery .section-heading p': 'We tried to hang Lucy’s pictures straight. Then we remembered we’re elves.',
+          '#randomGallery': 'Pick a mystery picture',
+          '#magic .eyebrow': 'North Pole magic',
+          '#magic h2': 'The elves bewitched the frame!',
+          '#magic p': 'Lucy’s magic frame still works. Press the button and see which picture the elves put in it next.',
+          '#swapArt': 'Swap it, elves!',
+          '#artist .eyebrow': 'Artist in charge (usually)',
+          '#confettiButton': 'Pop the Christmas confetti!',
+          '.desktop-play .eyebrow': 'Elf mischief',
+          '.desktop-play h2': 'An elf stole the button!',
+          '.desktop-play p': 'Catch the runaway button if you can. The elf holding it has very fast feet.',
+          '.mobile-play .eyebrow': 'Elf mischief',
+          '.mobile-play h2': 'Test the elves’ wand!',
+          '.mobile-play p': 'We dipped Lucy’s wand in Christmas magic. Give it a tap and see what comes out.',
+          '.footer-brand strong': 'Lucy’s Art Castle · Christmas Elf Workshop',
+          '.footer-brand span': '✶',
+          'footer > p:first-of-type': 'We’ll tidy up before January. Probably.'
+        };
+        for (const [selector, value] of Object.entries(copy)) {
+          document.querySelector(selector).textContent = value;
+        }
+        document.querySelector('.hero h1').firstChild.nodeValue = 'The elves have ';
+        document.querySelector('.hero-note p').innerHTML = '<strong>Lucy!</strong> Find us if you can. Try looking where we left the evidence. Love, the elves.';
+        document.querySelector('.hero-stage').setAttribute('aria-label', 'The elves caught on camera');
+        const marquee = document.querySelector('.marquee');
+        marquee.setAttribute('aria-label', 'The elves’ Christmas workshop');
+        const workshopNotes = ['★ Crayons borrowed', '✦ Pictures hung wonky', '★ Elves on the loose'];
+        for (const group of marquee.querySelectorAll('.marquee-group')) {
+          group.replaceChildren(...workshopNotes.map((note) => {
+            const label = document.createElement('span');
+            label.textContent = note;
+            return label;
+          }));
+        }
+  
+        const photo = document.querySelector('.elf-photo img');
+        photo.src = photo.dataset.src;
+        document.querySelectorAll('[data-elf-only]').forEach((element) => {
+          element.hidden = false;
+        });
+  
+        const spots = [...document.querySelectorAll('.elf-spot')];
+        const progress = document.querySelector('#elf-hunt-progress');
+        const clue = document.querySelector('#elf-hunt-clue');
+        const clues = [
+          'Clue: one elf got a little too close to the camera.',
+          'Clue: look near the wonky pictures.',
+          'Clue: someone has been playing with the magic frame.'
+        ];
+        const found = new Set();
+        for (const spot of spots) {
+          spot.addEventListener('click', () => {
+            const name = spot.dataset.elfName;
+            if (found.has(name)) return;
+            found.add(name);
+            spot.setAttribute('aria-pressed', 'true');
+            progress.textContent = found.size + ' of ' + spots.length + ' elves found';
+            const next = spots.findIndex((candidate) => !found.has(candidate.dataset.elfName));
+            clue.textContent = next === -1
+              ? 'You caught us all, Lucy! We owe you a tidy-up. Merry Christmas!'
+              : 'You found ' + name + '! ' + clues[next];
+          });
+        }
+        const headline = document.querySelector('.hero h1');
+        headline.tabIndex = -1;
+        headline.focus({ preventScroll: true });
+        window.scrollTo(0, 0);
+      }
+    })();
+  </script>
   <script src="/app.js"></script>
   <script src="/engagement.js"></script>
 </body>

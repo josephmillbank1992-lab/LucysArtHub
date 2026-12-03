@@ -1,5 +1,5 @@
 
-[data-elf-only][hidden] { display: none !important; }
+.elf-trigger[hidden], [data-elf-only][hidden] { display: none !important; }
 
 html.elf-season {
   --pink: #f44b59;
@@ -128,9 +128,9 @@ html.elf-season {
   border: 1px solid #b39364;
   border-radius: 8px;
   background: #fffcf2;
-  rotate: -1.1deg;
+  rotate: -2.2deg;
 }
-.elf-season .art-card:nth-child(even) { rotate: 1.1deg; }
+.elf-season .art-card:nth-child(even) { rotate: 1.6deg; }
 .elf-season .art-card::before {
   content: "";
   position: absolute;
@@ -219,5 +219,57 @@ html.elf-season {
   .elf-season .hero { gap: 32px; padding-top: 44px; }
   .elf-photo figcaption { padding-right: 47px; text-align: left; }
   .elf-season .gallery-section > .elf-spot { margin-top: -12px; }
-  .elf-season .art-card, .elf-season .art-card:nth-child(even) { rotate: 0deg; }
+  .elf-season .art-card, .elf-season .art-card:nth-child(even) { rotate: -.65deg; }
+}
+
+.elf-trigger {
+  margin-top: 20px;
+  padding: 12px 16px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 18px;
+  border: 2px dashed #bd2544;
+  background: #fff2d1;
+  color: #482130;
+  border-radius: 14px;
+}
+.elf-trigger p { margin: 0; }
+.elf-trigger strong { color: #a51d36; }
+.elf-trigger .pill-button { background: #a51d36; color: #fff; }
+.elf-season .hero-copy { animation: elf-reveal .42s ease-out both; }
+@keyframes elf-reveal {
+  from { opacity: .5; transform: rotate(2deg) translateY(10px); }
+  to { opacity: 1; transform: rotate(0) translateY(0); }
+}
+.elf-photo::after {
+  content: "ELF EVIDENCE";
+  position: absolute;
+  top: 18px;
+  right: 13px;
+  padding: 4px 8px;
+  color: #a51d36;
+  background: #fff0bf;
+  border: 2px solid #a51d36;
+  border-radius: 3px;
+  font-weight: 900;
+  font-size: .84rem;
+  transform: rotate(11deg);
+  pointer-events: none;
+}
+.elf-season .gallery-section::before {
+  content: "✶";
+  position: absolute;
+  top: 22px;
+  right: 12%;
+  color: #bd254429;
+  font-size: 4rem;
+  line-height: 1;
+  transform: rotate(18deg);
+  pointer-events: none;
+}
+@media (max-width: 640px) {
+  .elf-trigger { margin-top: 14px; }
+  .elf-trigger .pill-button { width: 100%; }
 }
