@@ -1,0 +1,223 @@
+
+[data-elf-only][hidden] { display: none !important; }
+
+html.elf-season {
+  --pink: #f44b59;
+  --pink-soft: #fbe1d9;
+  --pink-pale: #fff4e6;
+  --blue: #257357;
+  --blue-soft: #dce9d8;
+  --yellow: #f5bf59;
+  --yellow-soft: #fff0c7;
+  --purple: #a91f35;
+  --muted: #555b4f;
+  --ink: #17392c;
+  --cream: #fbf3e3;
+  --shadow: 0 16px 40px #12352816;
+}
+.elf-season body {
+  background: radial-gradient(ellipse at 10% 10%, #e7ecd6, transparent 35rem),
+    repeating-linear-gradient(122deg, #2b493409 0 1px, transparent 1px 8px), var(--cream);
+}
+.elf-season .sparkle-layer,
+.elf-season .castle-sky,
+.elf-season .featured-frame { display: none; }
+.elf-season .site-header {
+  background: #153e30;
+  color: #fff8e7;
+  border-color: #285843;
+  box-shadow: 0 8px 24px #153e3030;
+}
+.elf-season .brand, .elf-season .brand small, .elf-season .nav-links a { color: #fff8e7; }
+.elf-season .nav-links a:hover { color: #ffe4a2; background: #ffffff19; }
+.elf-season .brand-mark {
+  background: #ffdf89;
+  color: #a91f35;
+  border-radius: 10px;
+  transform: rotate(-9deg);
+}
+.elf-season .sound-toggle { background: #fff8e7; color: #153e30; }
+.elf-season .hero {
+  min-height: 0;
+  gap: clamp(28px, 5vw, 76px);
+  padding: clamp(50px, 8vw, 110px) 0 clamp(44px, 6vw, 84px);
+}
+.elf-season .hero h1 {
+  color: #153e30;
+  font-size: clamp(3.3rem, 7.6vw, 7.3rem);
+  line-height: .91;
+  letter-spacing: -.055em;
+  margin-top: 20px;
+}
+.elf-season .hero h1 span {
+  display: inline-block;
+  color: #b62038;
+  background: none;
+  -webkit-text-fill-color: #b62038;
+  transform: rotate(-3deg);
+}
+.elf-season .eyebrow {
+  color: #a91f35;
+  background: #ffedbc;
+  border-color: #d2a155;
+}
+.elf-season .hero-intro { max-width: 33rem; }
+.elf-season .pill-button.primary {
+  background: #b42037;
+  color: white;
+  box-shadow: 0 5px 0 #801326;
+}
+.elf-season .pill-button.secondary { background: #fffaf0; color: #193f30; border-color: #51705d; }
+.elf-season .hero-note {
+  transform: rotate(-2deg);
+  text-align: left;
+  background: #ffe39c;
+  color: #382f18;
+  border-radius: 3px 6px 14px 5px;
+  max-width: 24rem;
+  align-items: flex-start;
+}
+.elf-season .heart-badge { background: #b42037; color: white; flex: 0 0 auto; }
+.elf-season .hero-stage { min-height: 0; }
+.elf-photo {
+  position: relative;
+  width: calc(100% - 12px);
+  margin: 0;
+  padding: 11px 11px 0;
+  background: #fffaf0;
+  box-shadow: 0 18px 44px #153e304b, 0 0 0 1px #2d39251c;
+  transform: rotate(3deg);
+}
+.elf-photo::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  left: calc(50% - 48px);
+  top: -12px;
+  width: 96px;
+  height: 24px;
+  transform: rotate(-9deg);
+  background: repeating-linear-gradient(125deg, #bb2d43 0 9px, #ffe8c7 9px 17px);
+  opacity: .94;
+}
+.elf-photo img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+  background: #224839;
+}
+.elf-photo figcaption {
+  padding: 13px 4px 15px;
+  text-align: center;
+  font-weight: 900;
+  color: #294b3a;
+}
+.elf-season .marquee {
+  background: #183f31;
+  border: solid #b42037;
+  border-width: 5px 0;
+}
+.elf-season .marquee-track { color: #fff3ce; animation: none; }
+.elf-season .marquee-group { gap: clamp(14px, 4vw, 54px); flex-wrap: wrap; justify-content: center; padding-inline: 16px; }
+.elf-season .marquee-group[aria-hidden] { display: none; }
+.elf-season .marquee-track { width: 100%; justify-content: center; }
+.elf-season .gallery-section, .elf-season .magic-section { position: relative; }
+.elf-season .art-card {
+  position: relative;
+  border: 1px solid #b39364;
+  border-radius: 8px;
+  background: #fffcf2;
+  rotate: -1.1deg;
+}
+.elf-season .art-card:nth-child(even) { rotate: 1.1deg; }
+.elf-season .art-card::before {
+  content: "";
+  position: absolute;
+  top: -9px;
+  left: calc(50% - 25px);
+  z-index: 2;
+  width: 50px;
+  height: 17px;
+  background: repeating-linear-gradient(130deg, #367352 0 6px, #e8eed9 6px 12px);
+  rotate: -7deg;
+  pointer-events: none;
+}
+.elf-season .art-card:nth-child(even)::before {
+  background: repeating-linear-gradient(130deg, #b42037 0 6px, #fce4d9 6px 12px);
+  rotate: 7deg;
+}
+.elf-season .art-grid { row-gap: 28px; }
+.elf-season .filter-chip.active { background: #b42037; color: white; }
+.elf-season .magic-card, .elf-season .artist-panel, .elf-season .quote-card, .elf-season .play-card {
+  background: #fffaf0;
+  border: 1px dashed #9b7750;
+  box-shadow: var(--shadow);
+}
+.elf-season .swap-frame { rotate: 2deg; background: #eedfc3; }
+.elf-season .artist-icon { background: #e5eddb; }
+.elf-season footer { background: #153e30; color: #fff8e7; border-top: 5px solid #ba2a3d; }
+.elf-season footer p, .elf-season footer a { color: #fff8e7; }
+
+.elf-hunt {
+  width: min(1180px, calc(100% - 32px));
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .3rem .8rem;
+  padding: 13px 18px;
+  background: #ffedb8;
+  color: #533a17;
+  border: 1px dashed #a96d31;
+  border-radius: 0 0 12px 12px;
+}
+.elf-hunt p { margin: 0; }
+.elf-hunt strong { color: #9d1e32; }
+.elf-spot {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  border: 2px solid transparent;
+  background: transparent;
+  border-radius: 10px;
+  min-width: 51px;
+  min-height: 56px;
+  padding: 3px;
+  cursor: pointer;
+  color: #a91f35;
+  touch-action: manipulation;
+}
+.elf-spot:hover { background: #ffda8666; }
+.elf-spot:focus-visible { outline: 3px solid #185a40; outline-offset: 2px; }
+.elf-spot[aria-pressed="true"] { border-color: #286b4d; background: #dcebd0; }
+.elf-spot[aria-pressed="true"]::after {
+  content: "✓";
+  position: absolute;
+  right: -5px;
+  top: -6px;
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  color: white;
+  font-weight: 900;
+  background: #286b4d;
+}
+.elf-spot svg { width: 42px; height: 48px; overflow: visible; filter: drop-shadow(1px 2px 0 #41261336); }
+.elf-photo .elf-spot { position: absolute; bottom: 6px; right: 6px; transform: rotate(12deg); }
+.elf-season .gallery-section > .elf-spot { float: right; margin: -24px 5px 0 8px; transform: rotate(15deg); }
+.elf-season .magic-copy .elf-spot { margin-left: 6px; vertical-align: middle; transform: rotate(-12deg); }
+@media (max-width: 980px) {
+  .elf-season .hero h1 { font-size: clamp(3.2rem, 11vw, 6.2rem); }
+  .elf-season .hero-stage { width: min(100% - 18px, 570px); margin-inline: auto; }
+}
+@media (max-width: 640px) {
+  .elf-season .hero { gap: 32px; padding-top: 44px; }
+  .elf-photo figcaption { padding-right: 47px; text-align: left; }
+  .elf-season .gallery-section > .elf-spot { margin-top: -12px; }
+  .elf-season .art-card, .elf-season .art-card:nth-child(even) { rotate: 0deg; }
+}
